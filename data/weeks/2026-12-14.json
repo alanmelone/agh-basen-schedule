@@ -3,8 +3,8 @@
  "date_to": "2026-12-20",
  "pool": "sportowy",
  "title": "Rezerwacje pływalni w dniach 14-20.12.2026 r.",
- "image_url": "https://basen.agh.edu.pl/home/_processed_/e/c/csm_14-20.12.26MM_f72c2daf0b.webp",
- "fetched_at": "2026-12-14 22:04 UTC",
+ "image_url": "https://basen.agh.edu.pl/home/_processed_/1/9/csm_14-20.12POPR_270d9171cd.webp",
+ "fetched_at": "2026-12-15 11:51 UTC",
  "intervals": [
   {
    "day": 0,
@@ -92,30 +92,14 @@
   {
    "day": 1,
    "start_min": 1065,
-   "end_min": 1200,
-   "lanes": [
-    1,
-    2
-   ]
-  },
-  {
-   "day": 1,
-   "start_min": 1065,
    "end_min": 1340,
    "lanes": [
+    1,
+    2,
     3,
     4,
     5,
     6
-   ]
-  },
-  {
-   "day": 1,
-   "start_min": 1290,
-   "end_min": 1340,
-   "lanes": [
-    1,
-    2
    ]
   },
   {
