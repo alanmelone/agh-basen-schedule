@@ -3,8 +3,8 @@
  "date_to": "2027-01-03",
  "pool": "sportowy",
  "title": "Rezerwacje pływalni w dniach 28.12-03.01.2027 r.",
- "image_url": "https://basen.agh.edu.pl/home/_processed_/5/1/csm_MP_9a6853985a.webp",
- "fetched_at": "2026-12-28 13:58 UTC",
+ "image_url": "https://basen.agh.edu.pl/home/_processed_/5/1/csm_MP_7ded381e12.webp",
+ "fetched_at": "2026-12-29 00:04 UTC",
  "intervals": [
   {
    "day": 0,
@@ -45,7 +45,7 @@
   },
   {
    "day": 0,
-   "start_min": 1065,
+   "start_min": 1110,
    "end_min": 1340,
    "lanes": [
     1
